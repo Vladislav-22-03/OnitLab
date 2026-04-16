@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vladi\\Desktop\\Onit lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\healthchecks\\databasehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\healthchecks\\databasehealthcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\onit lab2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\onit lab2.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Migrations\\20260328183324_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Onit lab2\\Migrations\\20260328183324_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|c:\\users\\vladi\\desktop\\onit lab2\\onit lab2\\migrations\\20260328185903_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A6637AE-7FFC-4194-8F81-438BF955B6ED}|Onit lab2\\Onit lab2.csproj|solutionrelative:onit lab2\\migrations\\20260328185903_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 336,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260328185903_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Migrations\\20260328185903_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Migrations\\20260328185903_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Migrations\\20260328185903_InitialCreate.cs",
+              "RelativeToolTip": "Onit lab2\\Migrations\\20260328185903_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:59:04.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Onit lab2.http",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Onit lab2.http",
+              "RelativeDocumentMoniker": "Onit lab2\\Onit lab2.http",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Onit lab2.http",
+              "RelativeToolTip": "Onit lab2\\Onit lab2.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-28T18:55:26.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Program.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Program.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Program.cs",
+              "RelativeToolTip": "Onit lab2\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowEUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:30:31.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\appsettings.json",
+              "RelativeDocumentMoniker": "Onit lab2\\appsettings.json",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\appsettings.json",
+              "RelativeToolTip": "Onit lab2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-28T18:31:18.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Onit lab2\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:25:24.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseHealthCheck.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\HealthChecks\\DatabaseHealthCheck.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\HealthChecks\\DatabaseHealthCheck.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\HealthChecks\\DatabaseHealthCheck.cs",
+              "RelativeToolTip": "Onit lab2\\HealthChecks\\DatabaseHealthCheck.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:28:39.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Onit lab2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:23:34.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Dockerfile",
+              "RelativeDocumentMoniker": "Onit lab2\\Dockerfile",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Dockerfile",
+              "RelativeToolTip": "Onit lab2\\Dockerfile",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-28T18:38:38.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Models\\Product.cs",
+              "RelativeToolTip": "Onit lab2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:23:15.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260328183324_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Migrations\\20260328183324_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Onit lab2\\Migrations\\20260328183324_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\Migrations\\20260328183324_InitialCreate.cs",
+              "RelativeToolTip": "Onit lab2\\Migrations\\20260328183324_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T18:33:24.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\.env",
+              "RelativeDocumentMoniker": "Onit lab2\\.env",
+              "ToolTip": "C:\\Users\\vladi\\Desktop\\Onit lab2\\Onit lab2\\.env",
+              "RelativeToolTip": "Onit lab2\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-28T18:39:04.61Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

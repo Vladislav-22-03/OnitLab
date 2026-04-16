@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: lab_sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong!Password123
+      - MSSQL_PID=Express
+    ports:
+      - "1433:1433"
+    networks:
+      - lab_network
+
+  onit-lab2:
+    build:
+      context: .
+      dockerfile: Onit lab2/Dockerfile
+    container_name: lab_app
+    environment:
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=ProductDb;User Id=sa;Password=YourStrong!Password123;TrustServerCertificate=true;
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      - sqlserver
+    networks:
+      - lab_network
+
+networks:
+  lab_network:
+    driver: bridge
